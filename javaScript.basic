@@ -1,0 +1,56 @@
+1. What is JavaScript?
+
+Definition: JavaScript is a high-level, interpreted programming language used to create dynamic and interactive web pages and web applications.
+
+2. What are Template Literals?
+
+Definition: Template literals are a feature in JavaScript that allows embedding variables and expressions inside strings using backticks ( ) and${}` syntax.
+
+3. What is Hoisting?
+
+Definition: Hoisting is JavaScript's default behavior of moving variable and function declarations to the top of their scope before code execution.
+
+4. What are var, let, and const?
+
+Definition: var, let, and const are keywords used to declare variables in JavaScript. They differ in scope, redeclaration, and reassignment behavior.
+
+5. What are JavaScript Data Types?
+
+Definition: Data types define the kind of value that can be stored in a variable, such as Number, String, Boolean, Undefined, Null, Object, etc.
+
+6. What is an Array?
+
+Definition: An array is a special data structure used to store multiple values in a single variable in an ordered manner.
+
+7. What is the Difference Between == and ===?
+
+Definition: == compares values after type conversion, whereas === compares both value and data type without type conversion.
+
+8. What is isNaN()?
+
+Definition: isNaN() is a built-in JavaScript function used to determine whether a value is "Not-a-Number" (NaN).
+
+9. What is null?
+
+Definition: null is a special value that represents the intentional absence of any object value.
+
+What is undefined?
+
+Definition: undefined is a value automatically assigned to variables that have been declared but not initialized.
+
+10. What is the typeof Operator?
+
+Definition: The typeof operator is used to determine and return the data type of a variable or value.
+
+Interview-Friendly 1-Line Definitions
+JavaScript: A scripting language used to create dynamic and interactive web applications.
+Template Literals: Strings that allow embedded expressions using backticks and ${}.
+Hoisting: JavaScript behavior that moves declarations to the top of their scope.
+var, let, const: Keywords used for variable declaration in JavaScript.
+Data Types: Categories of values that determine the type of data stored.
+Array: An ordered collection of multiple values stored in a single variable.
+== vs ===: Loose equality vs strict equality comparison operators.
+isNaN(): Function used to check whether a value is Not-a-Number.
+null: Represents an intentional empty value.
+undefined: Represents a variable that has not been assigned a value.
+typeof: Operator used to find the type of a value or variable.
